@@ -1,0 +1,25 @@
+📸 Screenshot Automation Project
+🧩 Overview
+
+This project is a simple Python automation tool that captures multiple screenshots automatically using the PyAutoGUI library.
+It can be configured to take screenshots at set time intervals and save them with unique file names — perfect for tracking changes on your screen, creating time-lapse sequences, or monitoring applications.
+
+⚙️ Features
+
+🖼️ Capture multiple screenshots automatically
+
+🕒 Adjustable time intervals between captures
+
+💾 Automatically saves files with unique names (timestamp or counter)
+
+📂 Optional folder-based organization for all screenshots
+
+✅ Cross-platform (Windows, macOS, Linux)
+
+🧠 Technologies Used
+
+Python 3.x
+
+PyAutoGUI – for taking screenshots
+
+time & os modules – for timing and file handling
